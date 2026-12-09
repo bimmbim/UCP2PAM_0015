@@ -1,0 +1,33 @@
+# Build outputs
+/build/
+*/build/
+
+# Gradle files
+.gradle/
+.kotlin/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Generated files
+*.log
+
+# Keystore
+*.keystore
+*.jks
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Gradle log output
+gradlew_output*.txt
+gradlew_backup*.txt
+gradlew_main*.txt
+
+# Cache
+caches/
